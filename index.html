@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Binance 2026 Luminous Almanac</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;800&family=JetBrains+Mono:wght@500&family=Noto+Sans+SC:wght@300;500;700&family=Noto+Serif+SC:wght@700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Tailwind Config to match PRD Variables -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'binance-yellow': '#F0B90B',
+            },
+            fontFamily: {
+              'ui': ['Inter', 'sans-serif'],
+              'hei': ['"Noto Sans SC"', 'sans-serif'],
+              'song': ['"Noto Serif SC"', 'serif'],
+              'code': ['"JetBrains Mono"', 'monospace'],
+            },
+            animation: {
+              'beam-pulse': 'beamPulse 5s ease-in-out infinite alternate',
+              'dot-breathe': 'dotBreathe 3s infinite',
+            },
+            keyframes: {
+              beamPulse: {
+                '0%': { opacity: '0.7', boxShadow: '0 0 20px #F0B90B' },
+                '100%': { opacity: '1', boxShadow: '0 0 40px #F0B90B' },
+              },
+              dotBreathe: {
+                '0%, 100%': { opacity: '1', transform: 'scale(1)' },
+                '50%': { opacity: '0.6', transform: 'scale(0.8)' },
+              }
+            }
+          }
+        }
+      }
+    </script>
+
+    <!-- Global Styles for Background (PRD Specification) -->
+    <style>
+      body {
+        margin: 0;
+        background-color: #000;
+        background-image: radial-gradient(circle at 50% 0%, #151921 0%, #000 85%), radial-gradient(circle at 85% 30%, rgba(240, 185, 11, 0.08) 0%, transparent 50%);
+        height: 100vh;
+        overflow: hidden;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "@google/genai": "https://esm.sh/@google/genai@^1.33.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.561.0"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
